@@ -1,0 +1,172 @@
+.pizza-composition-toggle {
+    cursor: pointer;
+  }
+
+  .ev-pizza-fancy-ingredients {
+    color: #333;
+   
+    }
+    .ev-pizza-fancy-ingredients  ul {
+        list-style: none;
+    }
+    .ev-pizza-fancy-ingredients li {
+        
+       
+    }
+    .ev-pizza-fancy-ingredients  p {
+        position: relative;
+        display: inline-flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        background-color: rgb(120, 124, 130);
+        color: #fff;
+        padding: 5px 20px;
+        font-size: 12px;
+        cursor: pointer;
+        margin-right: 8px;
+        margin-bottom: 8px;
+        user-select: none;
+        vertical-align: middle;
+        height: 36px;
+        border-radius: 40px;
+        box-sizing: border-box;
+        margin-bottom: 20px;
+      }
+      .ev-pizza-fancy-ingredients  strong {
+        display: block;
+        color: #333;
+        text-transform: uppercase;
+        font-size: 14px;
+        margin-bottom: 10px;
+      }
+      .ev-pizza-fancy-ingredients .pizza-quantity-badge {
+    position: absolute;
+    top: 0;
+    right:-5px;
+    border-radius: 50%;
+    background-color: hotpink;
+    color: #fff;
+    padding: 5px;
+  }
+  .group-components  {
+        display: flex;
+    flex-direction: row;
+    row-gap: 10px;
+    justify-content: space-between;
+
+    width: 100%;
+    padding: 10px;
+    box-shadow: 4px 4px 8px 0px rgba(34, 60, 80, 0.2);
+    margin-right: 10px;
+  }
+  .group-component {
+      display: flex;
+    flex-direction: column;
+    row-gap: 10px;
+    justify-content: space-between;
+  }
+  .group-components .group-component input[type=text],.group-components .group-component textarea  {
+    width: 100%;
+  }
+  .component-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .component-details {
+    flex: 1;
+    text-align: left;
+  }
+  .component-details > span {
+    display: block;
+    text-align: left;
+  }
+  .component-actions span {
+    cursor: pointer;
+  }
+  .component-actions .edit-component {
+    color: rgb(151, 49, 151);
+  }
+  .component-actions .remove-component {
+    color: rgb(218, 53, 47);
+  }
+  .component-body-collapse {
+    display: none;
+  }
+
+   
+  .form-group {
+    display: inline-block;
+  }
+  .form-group-full.component-image {
+    cursor:pointer;
+  }
+  .group-header {
+    display: flex;
+    align-items: center;
+  }
+  .group-header > div {
+    margin-right: 20px;
+  }
+  /* .group-image {
+    width: 70px;
+    height: 100px;
+  } */
+  .group-image img {
+    display: block;
+    width: 100px;
+  }
+  .form-group-image {
+    display: flex;
+    align-items: center;
+  }
+  .form-group-image label {
+    margin-right:10px;
+  }
+  .group-image {
+cursor: pointer;
+  }
+  #u_pizza_product_data {
+    padding: 20px
+  }
+  #u_pizza_product_data label {
+    margin-left: 0;
+    width: auto;
+    float: none;
+  }
+  #u_pizza_product_data .select2-container {
+    float: none;
+  }
+  #u_pizza_product_data .group-components input[type=text] {
+    width: auto;
+    float:none;
+  }
+  #u-pizza-settings .wc-metabox-content {
+    padding: .75em .75em .75em 1em;
+  }
+  #u_pizza_product_data .pizza-type-select label {
+    display: inline-block;
+    padding: 15px 8px;
+    background-color: thistle;
+    font-size: 20px;
+    text-align: center;
+    vertical-align: middle;
+  }
+  .pizza-type-select input {
+    display: none;
+  }
+  .pizza-type-select {
+    margin-bottom: 20px;
+  }
+  .form-price-inc {
+    margin-bottom: 10px;
+  }
+  #u_pizza_product_data .pizza-type-select input:checked + label {
+    background-color: rgb(124, 60, 124);
+    color: #fff;
+  }
+.component-img > img {
+width: 100%;
+height: 100px;
+}
